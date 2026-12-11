@@ -8,6 +8,8 @@ export const Spotlights: React.FC = () => {
         <div className="absolute inset-0 overflow-visible">
             {Array.from({ length: spotlightCount }).map((_, index) => {
                 const angle = -43 + (index * 90) / (spotlightCount - 1)
+                // Slumpad fördröjning per strålkastare är avsikten – animationen ska inte gå i takt.
+                // eslint-disable-next-line react-hooks/purity
                 const randomDelay = Math.random() * 5
 
                 return (
